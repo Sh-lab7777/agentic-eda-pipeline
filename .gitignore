@@ -1,0 +1,19 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+venv/
+env/
+*.egg-info/
+
+# Generated outputs (keep the folder, ignore generated files)
+outputs/*.png
+outputs/*.md
+!outputs/.gitkeep
+
+# OS
+.DS_Store
